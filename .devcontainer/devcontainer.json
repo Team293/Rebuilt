@@ -1,0 +1,12 @@
+{
+  "name": "Rebuilt WPILib 2026",
+  "image": "mcr.microsoft.com/devcontainers/java:1-17-bookworm",
+  "remoteUser": "vscode",
+  "postCreateCommand": "./gradlew build",
+  "postAttachCommand": "bash .devcontainer/install-wpilib-extension.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": ["vscjava.vscode-java-pack"]
+    }
+  }
+}
