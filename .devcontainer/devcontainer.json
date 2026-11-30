@@ -2,11 +2,17 @@
   "name": "Rebuilt WPILib 2026",
   "image": "mcr.microsoft.com/devcontainers/java:1-17-bookworm",
   "remoteUser": "vscode",
+  "remoteEnv": {
+    "JAVA_HOME": "/usr/lib/jvm/msopenjdk-current"
+  },
   "postCreateCommand": "./gradlew build",
   "postAttachCommand": "bash .devcontainer/install-wpilib-extension.sh",
   "customizations": {
     "vscode": {
-      "extensions": ["vscjava.vscode-java-pack"]
+      "extensions": ["vscjava.vscode-java-pack"],
+      "settings": {
+        "java.import.gradle.java.home": "/usr/lib/jvm/msopenjdk-current"
+      }
     }
   }
 }
